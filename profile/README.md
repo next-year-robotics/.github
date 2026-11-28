@@ -30,6 +30,8 @@ This organization is named after that year. We build open robots end to end: fra
 
 **Maknae** (Mobile Assistant for Kin's Needs And Errands) is a small mobile robot for older adults who have trouble getting around. It brings things like a water bottle or glasses at home, walks along with the person outside, and lets family know when something goes wrong.
 
+[Build story (English)](https://next-year-robotics.github.io/maknae/en/) · [막내 제작기](https://next-year-robotics.github.io/maknae/) · [슬라이드](https://next-year-robotics.github.io/maknae/slides/)
+
 | Repository | What it is |
 | --- | --- |
 | [mobile-robot](https://github.com/next-year-robotics/mobile-robot) | The robot: frame CAD, base interface board, STM32 firmware, and ROS 2 packages on the Raspberry Pi 5 |
