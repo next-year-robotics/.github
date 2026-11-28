@@ -2,7 +2,9 @@
   <img src="https://raw.githubusercontent.com/next-year-robotics/.github/main/profile/assets/nyr-header.svg" width="100%" alt="Next Year Robotics. 내년엔 진짜 됩니다. Still one year away.">
 </p>
 
-**"Robotics will be solved next year."** We have heard it every year since 2016.
+**Will robotics be solved next year?**
+
+**Yeah, next year.** We’ve heard that every year since 2016. Ask us again in a year.
 
 | Year | What happened | Robotics solved? |
 | --- | --- | --- |
@@ -16,7 +18,7 @@
 | 2023 | ALOHA and ACT, Diffusion Policy, and RT-2, the first VLA | Next year |
 | 2024 | Mobile ALOHA, OpenVLA, π0 | Next year |
 | 2025 | Gemini Robotics, GR00T N1, Helix, π0.5 | Next year |
-| 2026 | Next Year Robotics starts building Maknae | **Next year. For real this time.** |
+| 2026 | VLA, VLM, WLA. Our pick for 2026 was GPT-6 Astra, a general-purpose LLM. It was already sending movement commands directly to a mobile robot in a [CoRL 2026 workshop demo](https://www.gt-rail.com/blog/astra-beyond-tabletop/). Looks like LLMs are eating robotics, too.<br>And we started building Maknae. | **Next year. For real this time.** |
 
 This organization is named after that year. We build open robots end to end: frame CAD, boards and firmware, ROS 2, and the apps people use around the robot.
 
